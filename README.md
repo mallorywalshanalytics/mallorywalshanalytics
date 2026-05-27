@@ -1,16 +1,19 @@
-## Hi there 👋
+# Mallory Walsh RN | MSc Health Data Science
 
-<!--
-**mallorywalshanalytics/mallorywalshanalytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Registered Nurse transitioning into Health Data Science with expertise in healthcare systems, clinical workflows, healthcare analytics, and AI applications.
 
-Here are some ideas to get you started:
+## Areas of Interest
+🩺 Healthcare AI  
+📊 Clinical Data Analytics  
+📈 Real-World Evidence  
+🧠 Health Informatics  
+💻 SQL | R | SPSS  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Heart Disease Risk Profiling
+- Cardiovascular Statistical Modeling
+- Interactive Healthcare AI Workflows
+- SQL for Healthcare Analytics
+
+## Connect
+LinkedIn: www.linkedin.com/in/mallory-walsh-rn-461b6a9b
